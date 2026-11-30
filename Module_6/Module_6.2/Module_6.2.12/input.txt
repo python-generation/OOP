@@ -76,3 +76,24 @@ for index, elem in enumerate(cyclic_list):
         break
     print(elem, end=' ')
 
+# TEST_8:
+cyclic_list = CyclicList()
+
+for index, elem in enumerate(cyclic_list):
+    print(elem, end=' ')
+
+# TEST_9:
+def repeat(seq):
+    for index, elem in enumerate(cyclic_list):
+        print(elem, end=' ')
+        if index >= (len(seq) / 2 - 1):
+            break
+
+cyclic_list = CyclicList([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12])
+
+repeat(cyclic_list)
+print()
+repeat(cyclic_list)
+print()
+repeat(cyclic_list)
+
